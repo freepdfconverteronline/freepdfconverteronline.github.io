@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://freepdfconverteronline.github.io/sitemap.xml
