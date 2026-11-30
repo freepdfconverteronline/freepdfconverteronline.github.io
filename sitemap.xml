@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://allfiletools.pages.dev/</loc></url>
   <url><loc>https://allfiletools.pages.dev/compress-pdf</loc></url>
@@ -18,5 +18,11 @@
   <url><loc>https://allfiletools.pages.dev/compress-pdf-to-200kb</loc></url>
   <url><loc>https://allfiletools.pages.dev/compress-pdf-to-300kb</loc></url>
   <url><loc>https://allfiletools.pages.dev/compress-pdf-to-500kb</loc></url>
+  <url><loc>https://allfiletools.pages.dev/compress-pdf-to-1mb</loc></url>
+  <url><loc>https://allfiletools.pages.dev/compress-pdf-to-2mb</loc></url>
+  <url><loc>https://allfiletools.pages.dev/png-to-jpg</loc></url>
+  <url><loc>https://allfiletools.pages.dev/jpg-to-png</loc></url>
+  <url><loc>https://allfiletools.pages.dev/webp-to-jpg</loc></url>
+  <url><loc>https://allfiletools.pages.dev/image-resizer</loc></url>
+  <url><loc>https://allfiletools.pages.dev/image-compressor</loc></url>
 </urlset>
-
